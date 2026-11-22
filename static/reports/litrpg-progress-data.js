@@ -107,7 +107,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-11-18',
+  asOf: '2026-11-21',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -138,7 +138,7 @@ window.LITRPG_PROGRESS = {
       volumes: [
         { n: '1',  state: 'read' },
         { n: '2',  state: 'read' },
-        { n: '3',  state: 'bought', title: 'Hero', note: 'Released Nov 17, 2026.' },
+        { n: '3',  state: 'reading', title: 'Hero', note: 'Released Nov 17, 2026.' },
         { n: '4',  state: 'announced', date: '2027-02-09' },
         { n: '5',  state: 'announced', date: '2027-04-06' },
         { n: '6',  state: 'digital' },
@@ -372,6 +372,15 @@ window.LITRPG_PROGRESS = {
       volumes: [
         { n: '1', state: 'bought', note: 'Released Nov 10, 2026.' }
       ]
+    },
+
+    {
+      name: 'Azarinth Healer',
+      author: 'Rhaegar · Aethon Vault',
+      openEnded: true,
+      volumes: [
+        { n: '1', state: 'bought', note: 'Released Oct 27, 2026.' }
+      ]
     }
 
   ],
@@ -403,7 +412,6 @@ window.LITRPG_PROGRESS = {
     { series: 'Completionist Chronicles', n: '1', title: 'Ritualist' },
     { series: 'Threadbare', n: '1' },
     { series: 'A Thousand Li', n: '1', title: 'The First War' },
-    { series: 'Azarinth Healer', n: '1' },
     { series: 'Fall of Radiance', n: '1', title: "Ranger's Oath" },
     { series: 'Mother of Learning', n: '1' },
     { series: 'Arcane Ascension', n: '1', title: 'Sufficiently Advanced Magic' },
