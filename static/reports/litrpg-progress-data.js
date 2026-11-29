@@ -107,7 +107,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-11-21',
+  asOf: '2026-11-28',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -138,7 +138,7 @@ window.LITRPG_PROGRESS = {
       volumes: [
         { n: '1',  state: 'read' },
         { n: '2',  state: 'read' },
-        { n: '3',  state: 'reading', title: 'Hero', note: 'Released Nov 17, 2026.' },
+        { n: '3',  state: 'read', title: 'Hero', note: 'Released Nov 17, 2026.' },
         { n: '4',  state: 'announced', date: '2027-02-09' },
         { n: '5',  state: 'announced', date: '2027-04-06' },
         { n: '6',  state: 'digital' },
@@ -299,6 +299,16 @@ window.LITRPG_PROGRESS = {
         { n: '1', state: 'read', note: 'The Only Way Out Is Up — Orbit trade paperback, released Sep 29, 2026' },
         { n: '2', state: 'announced', title: 'There Are No Rules', date: '2027-07-13', unreleased: true }
       ]
+    },
+
+    {
+      name: 'Azarinth Healer',
+      author: 'Rhaegar · Aethon Vault',
+      openEnded: true,
+      volumes: [
+        { n: '1', state: 'read', note: 'Released Oct 27, 2026.' },
+        { n: '2', state: 'announced', date: '2027-06-22', unreleased: true }
+      ]
     }
 
   ],
@@ -370,16 +380,7 @@ window.LITRPG_PROGRESS = {
       author: 'ArcaneCadence · Aethon Vault',
       openEnded: true,
       volumes: [
-        { n: '1', state: 'bought', note: 'Released Nov 10, 2026.' }
-      ]
-    },
-
-    {
-      name: 'Azarinth Healer',
-      author: 'Rhaegar · Aethon Vault',
-      openEnded: true,
-      volumes: [
-        { n: '1', state: 'bought', note: 'Released Oct 27, 2026.' }
+        { n: '1', state: 'reading', note: 'Released Nov 10, 2026.' }
       ]
     }
 
@@ -400,6 +401,7 @@ window.LITRPG_PROGRESS = {
     { series: 'Awaken Online', n: '2', title: 'Precipice', date: '2027-05-04' },
     { series: "Jake's Magical Market", n: '2', title: 'A Trek Through Time', date: '2027-05-11' },
     { series: 'Backyard Starship', n: '2', title: 'Red Bounty', date: '2027-06-01' },
+    { series: 'Azarinth Healer', n: '2', date: '2027-06-22' },
     { series: 'Rise of Mankind', n: '2', title: 'Age of Bronze', date: '2027-07-06' },
     { series: 'The Sigilist', n: '2', title: 'There Are No Rules', date: '2027-07-13' }
   ],
