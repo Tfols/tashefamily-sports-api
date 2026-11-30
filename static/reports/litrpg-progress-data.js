@@ -307,7 +307,7 @@ window.LITRPG_PROGRESS = {
       openEnded: true,
       volumes: [
         { n: '1', state: 'read', note: 'Released Oct 27, 2026.' },
-        { n: '2', state: 'announced', date: '2027-06-22', unreleased: true }
+        { n: '2', state: 'announced', date: '2027-06-22' }
       ]
     }
 
@@ -401,7 +401,7 @@ window.LITRPG_PROGRESS = {
       openEnded: true,
       volumes: [
         { n: '1', state: 'bought',    title: "Ranger's Oath" },
-        { n: '2', state: 'announced', date: '2027-03-02', unreleased: true, title: 'Doom Bringers' }
+        { n: '2', state: 'announced', date: '2027-03-02', title: 'Doom Bringers' }
       ]
     }
 
