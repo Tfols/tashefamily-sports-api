@@ -107,7 +107,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-11-28',
+  asOf: '2026-11-30',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -413,7 +413,7 @@ window.LITRPG_PROGRESS = {
     { series: 'The Dark Profit Saga', n: '1', title: 'Orconomics' },
     { series: 'Completionist Chronicles', n: '1', title: 'Ritualist' },
     { series: 'Threadbare', n: '1' },
-    { series: 'A Thousand Li', n: '1', title: 'The First War' },
+    { series: 'A Thousand Li', n: '1', title: 'The First Step' },
     { series: 'Fall of Radiance', n: '1', title: "Ranger's Oath" },
     { series: 'Mother of Learning', n: '1' },
     { series: 'Arcane Ascension', n: '1', title: 'Sufficiently Advanced Magic' },
