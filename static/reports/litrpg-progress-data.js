@@ -382,6 +382,27 @@ window.LITRPG_PROGRESS = {
       volumes: [
         { n: '1', state: 'reading', note: 'Released Nov 10, 2026.' }
       ]
+    },
+
+    {
+      name: 'A Thousand Li',
+      author: 'Tao Wong · Ace',
+      openEnded: true,
+      volumes: [
+        { n: '1', state: 'print',  title: 'The First Step' },
+        { n: '2', state: 'bought', title: 'The First Stop' },
+        { n: '3', state: 'bought', title: 'The First War' }
+      ]
+    },
+
+    {
+      name: 'Fall of Radiance',
+      author: 'Blake Arthur Peel · Aethon Vault',
+      openEnded: true,
+      volumes: [
+        { n: '1', state: 'bought',    title: "Ranger's Oath" },
+        { n: '2', state: 'announced', date: '2027-03-02', unreleased: true, title: 'Doom Bringers' }
+      ]
     }
 
   ],
@@ -414,7 +435,6 @@ window.LITRPG_PROGRESS = {
     { series: 'Completionist Chronicles', n: '1', title: 'Ritualist' },
     { series: 'Threadbare', n: '1' },
     { series: 'A Thousand Li', n: '1', title: 'The First Step' },
-    { series: 'Fall of Radiance', n: '1', title: "Ranger's Oath" },
     { series: 'Mother of Learning', n: '1' },
     { series: 'Arcane Ascension', n: '1', title: 'Sufficiently Advanced Magic' },
     { series: 'The Primal Hunter', n: '1' },
