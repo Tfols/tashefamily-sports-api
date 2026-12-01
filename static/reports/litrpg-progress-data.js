@@ -107,7 +107,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-11-30',
+  asOf: '2026-12-01',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -309,6 +309,15 @@ window.LITRPG_PROGRESS = {
         { n: '1', state: 'read', note: 'Released Oct 27, 2026.' },
         { n: '2', state: 'announced', date: '2027-06-22' }
       ]
+    },
+
+    {
+      name: 'New Life as a Max Level Archmage',
+      author: 'ArcaneCadence · Aethon Vault',
+      openEnded: true,
+      volumes: [
+        { n: '1', state: 'read', note: 'Released Nov 10, 2026.' }
+      ]
     }
 
   ],
@@ -372,15 +381,6 @@ window.LITRPG_PROGRESS = {
         { n: '1', state: 'bought',    title: 'Child of Shadows', note: 'Released Nov 10, 2026.' },
         { n: '2', state: 'announced', date: '2027-02-16' },
         { n: '3', state: 'announced', date: '2027-04-13' }
-      ]
-    },
-
-    {
-      name: 'New Life as a Max Level Archmage',
-      author: 'ArcaneCadence · Aethon Vault',
-      openEnded: true,
-      volumes: [
-        { n: '1', state: 'reading', note: 'Released Nov 10, 2026.' }
       ]
     },
 
