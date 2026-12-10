@@ -488,14 +488,17 @@ function groupHtml(id,title,note,list,offset,secondary){
 function bookListHtml(list,id,heading,noteTail){
   var items=list.filter(function(b){return b&&(b.series||b.title);}).map(function(b,k){return {b:b,k:k};});
   if(!items.length) return '';
+  /* a date today or earlier counts as out now (viewer's local date) */
+  var now=new Date(), today=now.getFullYear()+'-'+('0'+(now.getMonth()+1)).slice(-2)+'-'+('0'+now.getDate()).slice(-2);
+  function upcoming(b){var d=parseDate(b.date); return d&&d.key>today?d:null;}
   items.sort(function(x,y){
-    var dx=parseDate(x.b.date), dy=parseDate(y.b.date);
+    var dx=upcoming(x.b), dy=upcoming(y.b);
     if(!dx&&!dy) return x.k-y.k;
     if(!dx) return -1; if(!dy) return 1;
     return dx.key<dy.key?-1:dx.key>dy.key?1:x.k-y.k;
   });
   var rows=items.map(function(it){
-    var b=it.b, d=parseDate(b.date);
+    var b=it.b, d=upcoming(b);
     var name=b.series ? esc(b.series)+' '+esc(lab(b.n))+(b.title?', <i>'+esc(b.title)+'</i>':'')
                       : '<i>'+esc(b.title)+'</i>';
     return '<li class="tb-item"><h3 class="tb-name">'+name+'</h3>'

@@ -23,7 +23,8 @@
                                entry holds only the fields below. No prices,
                                store links, ISBNs, stock notes, publishers,
                                commentary or local paths. The page shows
-                               out-now entries first, then dated ones by
+                               out-now entries first (including any whose
+                               date has passed), then upcoming ones by
                                release date. If the list is missing or empty,
                                the section is not drawn.
      radar       [ entry ]     optional. Books identified but not yet decided
@@ -42,7 +43,9 @@
                            For a standalone book leave series and n out and
                            give only title.
      date        optional  'YYYY-MM-DD' release date. Leave it out for a
-                           book that is out now (shown as "Out now").
+                           book that is out now (shown as "Out now"). A date
+                           of today or earlier also shows "Out now" by itself,
+                           so there is no need to remove it on release day.
 
    SERIES FIELDS
      name        required  series title
@@ -93,8 +96,9 @@
      Bought it (or it was a mistake):    delete its line from `toBuy`. Then
                                          mark it 'bought' in its series
                                          block (or add the volume there).
-     A to-buy book's date changes:       edit its date:, or remove date: once
-                                         it is out so it shows "Out now".
+     A to-buy book's date changes:       edit its date:. Once the date has
+                                         passed it shows "Out now" on its
+                                         own; no edit needed.
      Add a radar book:                   add one line to `radar`.
      Tom decides on a radar book:        move its line from `radar` to
                                          `toBuy`, or delete it from `radar`.
