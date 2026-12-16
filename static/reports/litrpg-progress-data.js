@@ -395,7 +395,7 @@ window.LITRPG_PROGRESS = {
       author: 'Tao Wong · Ace',
       openEnded: true,
       volumes: [
-        { n: '1', state: 'print',  title: 'The First Step' },
+        { n: '1', state: 'bought', title: 'The First Step' },
         { n: '2', state: 'bought', title: 'The First Stop' },
         { n: '3', state: 'bought', title: 'The First War' }
       ]
@@ -444,7 +444,6 @@ window.LITRPG_PROGRESS = {
     { series: 'The Dark Profit Saga', n: '1', title: 'Orconomics' },
     { series: 'Completionist Chronicles', n: '1', title: 'Ritualist' },
     { series: 'Threadbare', n: '1' },
-    { series: 'A Thousand Li', n: '1', title: 'The First Step' },
     { series: 'Mother of Learning', n: '1' },
     { series: 'Arcane Ascension', n: '1', title: 'Sufficiently Advanced Magic' },
     { series: 'The Primal Hunter', n: '1' },
