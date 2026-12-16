@@ -111,7 +111,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-12-01',
+  asOf: '2026-12-16',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -144,7 +144,7 @@ window.LITRPG_PROGRESS = {
         { n: '2',  state: 'read' },
         { n: '3',  state: 'read', title: 'Hero', note: 'Released Nov 17, 2026.' },
         { n: '4',  state: 'announced', date: '2027-02-09' },
-        { n: '5',  state: 'announced', date: '2027-04-06' },
+        { n: '5',  state: 'announced', date: '2027-04-20' },
         { n: '6',  state: 'digital' },
         { n: '7',  state: 'digital' },
         { n: '8',  state: 'digital' },
@@ -204,7 +204,7 @@ window.LITRPG_PROGRESS = {
       note: '15 titles. Dog-eared corners are side stories.',
       volumes: [
         { n: '1',   state: 'read',      title: 'Catharsis' },
-        { n: '2',   state: 'announced', title: 'Precipice', date: '2027-05-04' },
+        { n: '2',   state: 'announced', title: 'Precipice', date: '2027-05-18' },
         { n: '2.5', state: 'digital',   title: 'Retribution', side: true },
         { n: '3',   state: 'digital',   title: 'Evolution' },
         { n: '3.5', state: 'digital',   title: 'Apathy', side: true },
@@ -229,7 +229,7 @@ window.LITRPG_PROGRESS = {
       complete: true,
       volumes: [
         { n: '1', state: 'read' },
-        { n: '2', state: 'announced', date: '2027-05-11' },
+        { n: '2', state: 'announced', date: '2027-05-25' },
         { n: '3', state: 'digital' }
       ]
     },
@@ -239,7 +239,7 @@ window.LITRPG_PROGRESS = {
       author: 'Jez Cajiao',
       volumes: [
         { n: '1', state: 'read' },
-        { n: '2', state: 'announced', date: '2027-07-06' },
+        { n: '2', state: 'announced', date: '2027-07-27' },
         { n: '3', state: 'digital' },
         { n: '4', state: 'digital' },
         { n: '5', state: 'digital' },
@@ -255,7 +255,7 @@ window.LITRPG_PROGRESS = {
       complete: true,
       volumes: [
         { n: '1', state: 'read' },
-        { n: '2', state: 'digital' },
+        { n: '2', state: 'announced', title: 'Germination', date: '2027-05-04' },
         { n: '3', state: 'digital' },
         { n: '4', state: 'digital' },
         { n: '5', state: 'digital' },
@@ -322,6 +322,19 @@ window.LITRPG_PROGRESS = {
       volumes: [
         { n: '1', state: 'read', note: 'Released Nov 10, 2026.' }
       ]
+    },
+
+    {
+      name: 'Shadow Slave',
+      author: 'GuiltyThree · Aethon Vault',
+      openEnded: true,
+      volumes: [
+        { n: '1', state: 'reading',   title: 'Child of Shadows', note: 'Released Nov 10, 2026.' },
+        { n: '2', state: 'announced', date: '2027-02-16' },
+        { n: '3', state: 'announced', date: '2027-04-27' },
+        { n: '4', state: 'announced', title: 'Chainbreaker', date: '2027-06-08' },
+        { n: '5', state: 'announced', title: 'Dread Night', date: '2027-08-03' }
+      ]
     }
 
   ],
@@ -378,17 +391,6 @@ window.LITRPG_PROGRESS = {
     },
 
     {
-      name: 'Shadow Slave',
-      author: 'GuiltyThree · Aethon Vault',
-      openEnded: true,
-      volumes: [
-        { n: '1', state: 'bought',    title: 'Child of Shadows', note: 'Released Nov 10, 2026.' },
-        { n: '2', state: 'announced', date: '2027-02-16' },
-        { n: '3', state: 'announced', date: '2027-04-13' }
-      ]
-    },
-
-    {
       name: 'A Thousand Li',
       author: 'Tao Wong · Ace',
       openEnded: true,
@@ -417,18 +419,22 @@ window.LITRPG_PROGRESS = {
   toBuy: [
     { series: 'Beware of Chicken', n: '2' },
     { series: 'Beware of Chicken', n: '3' },
+    { series: 'Bobiverse', n: '6', title: 'The Infinite Extent', date: '2027-01-05' },
     { series: 'He Who Fights With Monsters', n: '4', title: 'Home', date: '2027-02-09' },
     { series: 'Shadow Slave', n: '2', title: 'Demon of Change', date: '2027-02-16' },
     { title: 'Overworld', date: '2027-03-23' },
-    { series: 'He Who Fights With Monsters', n: '5', date: '2027-04-06' },
-    { series: 'Shadow Slave', n: '3', title: 'Prince of Nothing', date: '2027-04-13' },
+    { series: 'He Who Fights With Monsters', n: '5', date: '2027-04-20' },
+    { series: 'Shadow Slave', n: '3', title: 'Prince of Nothing', date: '2027-04-27' },
     { series: 'Rune Seeker', n: '2', title: "Legacy of Ur'Thul", date: '2027-05-04' },
-    { series: 'Awaken Online', n: '2', title: 'Precipice', date: '2027-05-04' },
-    { series: "Jake's Magical Market", n: '2', title: 'A Trek Through Time', date: '2027-05-11' },
+    { series: 'Battle Mage Farmer', n: '2', title: 'Germination', date: '2027-05-04' },
+    { series: 'Awaken Online', n: '2', title: 'Precipice', date: '2027-05-18' },
+    { series: "Jake's Magical Market", n: '2', title: 'A Trek Through Time', date: '2027-05-25' },
     { series: 'Backyard Starship', n: '2', title: 'Red Bounty', date: '2027-06-01' },
+    { series: 'Shadow Slave', n: '4', title: 'Chainbreaker', date: '2027-06-08' },
     { series: 'Azarinth Healer', n: '2', date: '2027-06-22' },
-    { series: 'Rise of Mankind', n: '2', title: 'Age of Bronze', date: '2027-07-06' },
-    { series: 'The Sigilist', n: '2', title: 'There Are No Rules', date: '2027-07-13' }
+    { series: 'The Sigilist', n: '2', title: 'There Are No Rules', date: '2027-07-13' },
+    { series: 'Rise of Mankind', n: '2', title: 'Age of Bronze', date: '2027-07-27' },
+    { series: 'Shadow Slave', n: '5', title: 'Dread Night', date: '2027-08-03' }
   ],
 
   /* ------------------------------------------------------------------
@@ -445,10 +451,12 @@ window.LITRPG_PROGRESS = {
     { series: 'New Era Online', n: '1', title: 'Life Reset' },
     { series: 'Ascend Online', n: '1', date: '2026-12-01' },
     { series: 'Unorthodox Farming', n: '1', title: 'Oh, Great! I Was Reincarnated as a Farmer', date: '2026-12-15' },
-    { series: 'Bobiverse', n: '6', title: 'The Infinite Extent', date: '2027-01-05' },
     { series: 'Chance Encounter', n: '1', title: "World's Only Hero", date: '2027-02-02' },
     { series: 'Battleborne', n: '1', date: '2027-02-09' },
+    { series: 'Guardian of Aster Fall', n: '1', title: 'Battlefield Reclaimer', date: '2027-02-23' },
     { series: 'Zenith of Sorcery', n: '1', date: '2027-03-09' },
-    { series: 'Defiance of the Fall', n: '1', date: '2027-04-20' }
+    { series: 'Defiance of the Fall', n: '1', date: '2027-04-20' },
+    { series: 'My Vampire System', n: '1', date: '2027-06-15' },
+    { series: 'So You Want To Be A Hero?', n: '1', date: '2027-07-06' }
   ]
 };
