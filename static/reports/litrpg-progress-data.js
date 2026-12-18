@@ -111,7 +111,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-12-16',
+  asOf: '2026-12-17',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -329,11 +329,21 @@ window.LITRPG_PROGRESS = {
       author: 'GuiltyThree · Aethon Vault',
       openEnded: true,
       volumes: [
-        { n: '1', state: 'reading',   title: 'Child of Shadows', note: 'Released Nov 10, 2026.' },
+        { n: '1', state: 'read',      title: 'Child of Shadows', note: 'Released Nov 10, 2026.' },
         { n: '2', state: 'announced', date: '2027-02-16' },
         { n: '3', state: 'announced', date: '2027-04-27' },
         { n: '4', state: 'announced', title: 'Chainbreaker', date: '2027-06-08' },
         { n: '5', state: 'announced', title: 'Dread Night', date: '2027-08-03' }
+      ]
+    },
+
+    {
+      name: 'Fall of Radiance',
+      author: 'Blake Arthur Peel · Aethon Vault',
+      openEnded: true,
+      volumes: [
+        { n: '1', state: 'reading',   title: "Ranger's Oath" },
+        { n: '2', state: 'announced', date: '2027-03-02', title: 'Doom Bringers' }
       ]
     }
 
@@ -399,16 +409,6 @@ window.LITRPG_PROGRESS = {
         { n: '2', state: 'bought', title: 'The First Stop' },
         { n: '3', state: 'bought', title: 'The First War' }
       ]
-    },
-
-    {
-      name: 'Fall of Radiance',
-      author: 'Blake Arthur Peel · Aethon Vault',
-      openEnded: true,
-      volumes: [
-        { n: '1', state: 'bought',    title: "Ranger's Oath" },
-        { n: '2', state: 'announced', date: '2027-03-02', title: 'Doom Bringers' }
-      ]
     }
 
   ],
@@ -422,6 +422,7 @@ window.LITRPG_PROGRESS = {
     { series: 'Bobiverse', n: '6', title: 'The Infinite Extent', date: '2027-01-05' },
     { series: 'He Who Fights With Monsters', n: '4', title: 'Home', date: '2027-02-09' },
     { series: 'Shadow Slave', n: '2', title: 'Demon of Change', date: '2027-02-16' },
+    { series: 'Fall of Radiance', n: '2', title: 'Doom Bringers', date: '2027-03-02' },
     { title: 'Overworld', date: '2027-03-23' },
     { series: 'He Who Fights With Monsters', n: '5', date: '2027-04-20' },
     { series: 'Shadow Slave', n: '3', title: 'Prince of Nothing', date: '2027-04-27' },
