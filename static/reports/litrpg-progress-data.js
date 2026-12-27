@@ -111,7 +111,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-12-17',
+  asOf: '2026-12-26',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -342,24 +342,17 @@ window.LITRPG_PROGRESS = {
       author: 'Blake Arthur Peel · Aethon Vault',
       openEnded: true,
       volumes: [
-        { n: '1', state: 'reading',   title: "Ranger's Oath" },
+        { n: '1', state: 'read',      title: "Ranger's Oath" },
         { n: '2', state: 'announced', date: '2027-03-02', title: 'Doom Bringers' }
       ]
-    }
-
-  ],
-
-  /* ------------------------------------------------------------------
-     OWNED, NOT YET STARTED
-     ------------------------------------------------------------------ */
-  unstarted: [
+    },
 
     {
       name: 'Cradle',
       author: 'Will Wight',
       complete: true,
       volumes: [
-        { n: '1',  state: 'bought' },
+        { n: '1',  state: 'reading', title: 'Unsouled' },
         { n: '2',  state: 'bought' },
         { n: '3',  state: 'bought' },
         { n: '4',  state: 'print' },
@@ -372,7 +365,14 @@ window.LITRPG_PROGRESS = {
         { n: '11', state: 'print' },
         { n: '12', state: 'print' }
       ]
-    },
+    }
+
+  ],
+
+  /* ------------------------------------------------------------------
+     OWNED, NOT YET STARTED
+     ------------------------------------------------------------------ */
+  unstarted: [
 
     {
       name: 'Beware of Chicken',
@@ -457,6 +457,7 @@ window.LITRPG_PROGRESS = {
     { series: 'Zenith of Sorcery', n: '1', date: '2027-03-09' },
     { series: 'Defiance of the Fall', n: '1', date: '2027-04-20' },
     { series: 'My Vampire System', n: '1', date: '2027-06-15' },
+    { series: "A Soldier's Life", n: '1', date: '2027-06-29' },
     { series: 'So You Want To Be A Hero?', n: '1', date: '2027-07-06' }
   ]
 };
