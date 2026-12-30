@@ -111,7 +111,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-12-26',
+  asOf: '2026-12-29',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -352,8 +352,8 @@ window.LITRPG_PROGRESS = {
       author: 'Will Wight',
       complete: true,
       volumes: [
-        { n: '1',  state: 'reading', title: 'Unsouled' },
-        { n: '2',  state: 'bought' },
+        { n: '1',  state: 'read', title: 'Unsouled' },
+        { n: '2',  state: 'reading', title: 'Soulsmith' },
         { n: '3',  state: 'bought' },
         { n: '4',  state: 'print' },
         { n: '5',  state: 'print' },
