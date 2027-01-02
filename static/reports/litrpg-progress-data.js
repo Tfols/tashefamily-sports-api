@@ -111,7 +111,7 @@
 
 window.LITRPG_PROGRESS = {
 
-  asOf: '2026-12-29',
+  asOf: '2027-01-02',
 
   /* ------------------------------------------------------------------
      STARTED
@@ -451,6 +451,7 @@ window.LITRPG_PROGRESS = {
     { series: 'New Era Online', n: '1', title: 'Life Reset' },
     { series: 'Ascend Online', n: '1', date: '2026-12-01' },
     { series: 'Unorthodox Farming', n: '1', title: 'Oh, Great! I Was Reincarnated as a Farmer', date: '2026-12-15' },
+    { title: 'Operation Bounce House', date: '2027-01-26' },
     { series: 'Chance Encounter', n: '1', title: "World's Only Hero", date: '2027-02-02' },
     { series: 'Battleborne', n: '1', date: '2027-02-09' },
     { series: 'Guardian of Aster Fall', n: '1', title: 'Battlefield Reclaimer', date: '2027-02-23' },
